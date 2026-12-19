@@ -5,7 +5,6 @@ import {
   ChevronDownIcon,
   MagnifyingGlassIcon,
   ChatBubbleLeftIcon,
-  CheckCircleIcon,
   XCircleIcon,
   ClockIcon,
   UserIcon,

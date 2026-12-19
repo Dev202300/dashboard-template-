@@ -111,7 +111,7 @@ const initialProducts: Product[] = [
 ];
 
 // Create a global state for products
-let globalProducts = [...initialProducts];
+const globalProducts = [...initialProducts];
 
 export default function EditProductPage({ params }: { params: Promise<{ id: string }> }) {
   const resolvedParams = use(params);

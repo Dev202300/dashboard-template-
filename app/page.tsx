@@ -1,4 +1,3 @@
-import Image from "next/image";
 import StatsHeader from './components/StatsHeader';
 import SalesAnalytics from './components/SalesAnalytics';
 import ActivityFeed from './components/ActivityFeed';

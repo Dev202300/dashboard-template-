@@ -8,10 +8,7 @@ import {
   CreditCard, 
   Truck, 
   HelpCircle, 
-  Moon, 
-  Sun, 
   LogOut, 
-  Settings 
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -29,7 +26,7 @@ const menuItems = [
 
 export default function Sidebar() {
   const pathname = usePathname();
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode] = useState(false);
 
   useEffect(() => {
     if (darkMode) {

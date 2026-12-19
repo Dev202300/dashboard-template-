@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import {
+  type ScriptableContext,
   Chart as ChartJS,
   CategoryScale,
   LinearScale,
@@ -120,9 +121,9 @@ export default function SalesAnalytics() {
       {
         label: 'Likely Returns',
         data: timeBasedData[timeFilter as keyof typeof timeBasedData].likely,
-        backgroundColor: (context: any) => {
+        backgroundColor: (context: ScriptableContext<'bar'>) => {
           const pattern = createPattern('#bde8e9');
-          return context.chart.ctx.createPattern(pattern, 'repeat');
+          return context.chart.ctx.createPattern(pattern, 'repeat') ?? '#bde8e9';
         },
         borderColor: '#bde8e9',
         borderWidth: 2,

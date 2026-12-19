@@ -9,7 +9,6 @@ import {
   XCircleIcon,
   ClockIcon,
   MapPinIcon,
-  PhoneIcon,
   EnvelopeIcon
 } from '@heroicons/react/24/outline';
 

@@ -13,7 +13,7 @@ interface Product {
 }
 
 // Time-based product data
-const timeBasedProducts = {
+const timeBasedProducts: Record<string, Product[]> = {
   'this-month': [
     {
       id: 1,

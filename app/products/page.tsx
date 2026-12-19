@@ -303,7 +303,7 @@ export default function ProductsPage() {
               </button>
             </div>
             <p className="text-gray-600 mb-6">
-              Are you sure you want to delete "{productToDelete.name}"? This action cannot be undone.
+              Are you sure you want to delete &quot;{productToDelete.name}&quot;? This action cannot be undone.
             </p>
             <div className="flex justify-end gap-3">
               <button
