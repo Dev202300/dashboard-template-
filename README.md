@@ -1,3 +1,7 @@
+# Dashboard Template
+
+[Live demo](https://dashboard-template-blue-omega.vercel.app/)
+
 ![screencapture-localhost-3000-2025-05-30-19_18_38](https://github.com/user-attachments/assets/8af33fbf-7434-42d9-97f4-23e51c599379)
 ![screencapture-localhost-3000-analytics-2025-05-30-19_19_34](https://github.com/user-attachments/assets/14187209-6d80-4d98-af78-f3bb21e374c1)
 ![screencapture-localhost-3000-orders-2025-05-30-19_19_44](https://github.com/user-attachments/assets/28b60fa2-29b9-4838-b8e3-98342c07b7fa)
